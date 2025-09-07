@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <form action="submit_registration" method="post">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="phone">Phone:</label><br>
+                <input type="tel" id="phone" name="phone" required><br><br>
+
+                <label for="dob">Birth Date:</label><br>
+                <input type="date" id="dob" name="dob"><br><br>
+                
+                <label for="photo">Profile photo:</label><br>
+                <input type="file" id="photo" name="photo" accept="image/*"><br><br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Academic Background</legend>   
+                <label for="current_education">Current Education Level:</label><br>
+                <select id="current_education" name="current_education">
+                    <option value="high_school">High School</option>
+                    <option value="bachelor">Bachelor's Degree</option>
+                    <option value="master">Master's Degree</option>
+                    <option value="phd">PhD</option>
+                </select>
+                <br><br>    
+                <label for="study_field">Field of Study:</label><br>
+                <input type="text" id="study_field" name="study_field"><br><br>
+                <label for="experience">Experience in Programming:</label><br>
+                <input type="number" id="experience" name="experience" min="0" max="20"> years<br><br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Course Preferences</legend> 
+                <p>Preferred Learning Mode:</p>
+                <input type="radio" id="online" name="learning_mode" value="online" required>
+                <label for="online">Online</label><br>
+                <input type="radio" id="offline" name="learning_mode" value="offline">
+                <label for="offline">Offline</label><br>
+                <input type="radio" id="hybrid" name="learning_mode" value="hybrid">
+                <label for="hybrid">Hybrid</label><br>
+                <br>
+                <p>Course Category:</p>
+                <input type="checkbox" id="web_dev" name="course_category" value="web_dev">
+                <label for="web_dev">Web Development</label><br>
+
+                <input type="checkbox" id="data_science" name="course_category" value="data_science">
+                <label for="data_science">Data Science</label><br>
+
+                <input type="checkbox" id="ai_ml" name="course_category" value="ai_ml">
+                <label for="ai_ml">AI/ML</label><br>
+
+                <input type="checkbox" id="devops" name="course_category" value="devops">
+                <label for="devops">DevOps</label><br>
+
+                <input type="checkbox" id="mobile_dev" name="course_category" value="mobile_dev">
+                <label for="mobile_dev">Mobile App Development</label><br>
+
+                <p>Preferred Schedule:</p>
+                <input type="radio" id="weekdays" name="preferred_schedule" value="weekdays">
+                <label for="weekdays">Weekdays</label><br>
+                <input type="radio" id="weekends" name="preferred_schedule" value="weekends">
+                <label for="weekends">Weekends</label><br>
+                <input type="radio" id="flexible" name="preferred_schedule" value="flexible">
+                <label for="flexible">Flexible</label><br>
+            </fieldset>
+        <br>
+        <fieldset>
+            <legend>Additional Information</legend>
+                <label for="Programming_experience">Programming Experience:</label><br>
+                0 years
+                <input type="range" id="Programming_experience" name="Programming_experience" min="0" max="10" value="0" oninput="output.value = this.value">10+ years<br>
+                Selected: <output id="output">0</output> years<br><br>
+                <label for="comments">Special Requirements or Comments:</label><br>
+                <textarea id="comments" name="comments" rows="4" cols="50"></textarea>
+
+                <p>Preferred Contact Method:</p>
+                <input type="radio" id="email" name="preferred_contact" value="email">
+                <label for="email">Email</label><br>
+                <input type="radio" id="phone" name="preferred_contact" value="phone">
+                <label for="phone">Phone</label><br>
+                <input type="radio" id="sms" name="preferred_contact" value="sms">
+                <label for="sms">SMS</label><br>
+            </fieldset>
+        <br>
+        <fieldset>
+            <legend>Terms and Conditions</legend>   
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the terms and conditions.</label><br><br>
+                <input type="checkbox" id="newsletter" name="newsletter">
+                <label for="newsletter">I want to receive newsletters and updates.</label><br><br>
+        </fieldset>
+        <br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
